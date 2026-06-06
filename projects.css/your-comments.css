@@ -1,0 +1,81 @@
+/* reply-form */
+
+.reply-form .section-title{
+    font-size: 23px;
+}
+
+.all-input{
+    width: 100%;
+}
+
+.all-input .row2 input{
+    width: 48%;
+    height: 40px;
+}
+
+.all-input .row2 input[type="text"]{
+    margin-right: 2%;
+}
+
+.all-input textarea{
+    height: 80px;
+    width: 98.5%;
+}
+
+.all-input .input{
+    padding: 10px 10px;
+    background-color: #f4f4f4;
+    border: 0;
+    opacity: 0.5;
+    font-size: 17px;
+    color: #354052;
+    border-bottom: 2px solid #EEE;
+    transition: border-bottom 0.2s , opacity 0.2s , outline 0.2s;
+}
+
+.all-input .input:focus{
+    outline: none;
+    border-bottom: 1px solid var(--mincolor);
+    outline: 2px solid rgb(66, 64, 64);
+    border-radius: 2px;
+    opacity: 1;
+}
+
+.all-input button{
+    width: 130px;
+    height: 50px;
+    color: var(--whitecolor);
+    font-size: 17px;
+    background-color: var(--mincolor);
+    border-radius: 3px;
+    cursor: pointer;
+    border: none;
+}
+
+/* Add footer */
+
+.footer{
+  position: relative;
+  top: 2400px;
+}
+
+/* search */
+
+.content-right .all-input{
+    position: relative;
+}
+
+.content-right .all-input .input{
+    width: 80%;
+    font-size: 15px;
+    padding-right: 40px;
+}
+
+.content-right .all-input i{
+    position: absolute;
+    right: 60px;
+    color: var(--mincolor);
+    cursor: pointer;
+    line-height: 40px;
+    
+}

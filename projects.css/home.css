@@ -1,0 +1,48 @@
+/* Home section*/
+
+.home {
+  height: 100vh;
+  background: url(../images.baraa/background1.jpg);
+  background-size: cover;
+  position: relative;
+}
+
+.home-contact{
+  position: absolute;
+  width: 65%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+}
+
+.home .title{
+  font-size: 2.7rem;
+  color: white;
+}
+
+.home .home-desc{
+  color: var(--whitecolor);
+  margin: 20px 0;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  line-height: 1.5;
+}
+
+.home .btn{
+  min-width: 150px;
+  padding: 15px 0;
+  border-radius: 3px;
+  border: 0;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.home .btn-start{
+  margin-right: 10px;
+  background: var(--whitecolor);
+}
+
+.home .btn-learn{
+  background:  var(--mincolor);
+  color: var(--whitecolor);
+}

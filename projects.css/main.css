@@ -1,0 +1,87 @@
+.title { 
+    text-align: center; 
+    position: relative; 
+}
+
+hr { 
+    width:9%; 
+    height: 0px; 
+    position: absolute; 
+    left: 45%; 
+}
+
+.box { 
+    width: 4%; 
+    height: 4px; /* تم تصحيح الاسم هنا */
+    background: green; 
+    position: absolute; 
+    top:55px;
+    left: 47.6%; 
+}
+
+#title { 
+    text-align: center; 
+    font-size: 15px;
+    position: absolute; 
+    top: 60px; /* تم تصحيح الاسم هنا */
+    left:330px;
+}
+.float{
+    margin-left:205px;
+    margin-top:100px;
+}
+
+.square {
+    position:relative;
+    box-shadow: 0px 0px 5px rgba(0,0,0,0.3); 
+    width: 200px; 
+    height: 200px; 
+    background:#fff; 
+    float: left; 
+    margin-top: 20px; 
+    margin-left: 30px; 
+}
+
+.clear { 
+    clear: left; 
+}
+img{
+    width:40px;
+    height:40px;
+    position:absolute;
+    top:10px;
+    left:75px;
+}
+.square:hover{
+    box-shadow: 0px 0px 5px rgba(0,0,0,0.6); 
+}
+/* عناوين الbox */
+.title1{
+    font-size:17px;
+    padding:43px 0px 0px 64px;
+}   
+.title2{
+    font-size:17px;
+    padding:43px 0px 0px 48px;
+}
+.title3{
+    font-size:17px;
+    padding:43px 0px 0px 50px ;
+}
+.title4{
+    font-size:17px;
+    padding:43px 0px 0px 57px;
+}  
+.title5{
+    font-size:17px;
+    padding:43px 0px 0px 63px;
+}    
+.title6{
+    font-size:17px;
+    padding:43px 0px 0px 58px ;
+}
+.p{
+    position:absolute;
+    top:73px;
+    left:19px;
+}

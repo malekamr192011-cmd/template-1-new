@@ -1,0 +1,44 @@
+/* Testimonail Section*/
+
+.testimonail{
+  position: relative;
+  background-image: url(../images.baraa/background3.jpg);
+  background-attachment: fixed;
+  height: 400px;
+}
+
+.testimonail-contact{
+  padding: 120px 0;
+  width: 85%;
+  margin: auto;
+}
+
+.testimonail-item{
+  width: 50%;
+  color: var(--whitecolor);
+}
+
+.testimonail-item .testimonail-toplayer{
+  padding:10px 2px 40px 100px;
+  position: relative; 
+}
+
+.testimonail-item .testimonail-toplayer img{
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  border-radius: 50%;
+}
+
+.testimonail-title{
+  margin:5px 0;
+}
+
+.testimonail-text{
+  color:  var(--mincolor);
+}
+
+.testimonail-desc{
+  line-height: 1.5;
+  font-size: 17px;
+}

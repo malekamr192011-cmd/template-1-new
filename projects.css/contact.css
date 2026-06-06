@@ -1,0 +1,85 @@
+/* Contact section*/
+
+.contact-item{
+    width: 33.3%;
+    margin-bottom: 50px;
+}
+
+.contact-item .icon{
+    color: var(--mincolor);
+}
+
+.contact-item-title{
+    font-size: 22px;
+}
+
+.contact-item-text{
+    color: var(--graycolor);
+}
+
+.all-input{
+    width: 65%;
+    margin:0 auto;
+}
+
+.all-input .row{
+    width: 100%;
+}
+
+.main-input{
+    height: 40px;
+}
+
+.all-input .row input{
+    width: 48%;  
+    margin: 0;
+    box-sizing: border-box;
+    letter-spacing: normal;
+    vertical-align: top;
+}
+
+.all-input .row input[type="text"]{
+    margin-right: 2%;
+}
+
+.all-input > .input{
+    width: 100%;
+    margin: 0 auto 20px auto;
+    box-sizing: border-box;
+}
+
+textarea{
+    height: 80px;
+}
+
+.all-input button{
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    min-width: 170px;
+    min-height: 50px;
+    cursor: pointer;
+    border: none;
+    color: var(--whitecolor);
+    background-color: var(--mincolor);
+    border-radius: 3px;
+}
+
+.all-input .input{
+    margin-bottom: 20px;
+    background-color: #F4F4F4;
+    border: none;
+    opacity: 0.5;
+    border-bottom: 2px solid #EEE;
+    color: #354052;
+    padding:0 10px;
+    font-size: 17px;
+    transition: border-bottom 0.2s , opacity 0.2s , outline 0.2s;
+}
+
+.all-input .input:focus {
+    outline: none;
+    border-bottom: 1px solid var(--mincolor);
+    outline: 2px solid  rgb(66, 64, 64);
+    opacity: 1;
+}

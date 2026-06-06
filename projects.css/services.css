@@ -1,0 +1,64 @@
+/* services section */
+
+.services{
+  background-color: #f9f9f9;
+}
+
+
+.services-item{
+  width: 50%;
+}
+
+.services-item .section-header{
+  text-align: left;
+}
+
+.services-item .section-header .line{
+  margin: 0 0 50px 0;
+}
+
+.services-item-desc{
+  padding-right: 20px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--graycolor);
+}
+
+.services-list li{
+  color: var(--graycolor);
+}
+
+.services-item .services-list li i{
+  border: 1px solid  var(--mincolor);
+  color:  var(--mincolor);
+  width: 30px;
+  height: 30px;
+  padding:6px 4px;
+  border-radius: 50%;
+}
+
+.services-item-img img{
+  width: 100%;
+}
+
+.services-bollets{
+  list-style: none;
+}
+
+.services-bollets li{
+  width: 10px;
+  height: 10px;
+  background-color: var(--graycolor);
+  margin: 15px 5px;
+  border-radius: 15px;
+}
+
+.services-bollets li.active{
+  background-color:  var(--mincolor);
+  width: 20px;
+  height: 10px;
+}
+
+.services-bollets li:hover{
+  background-color:  var(--mincolor)
+}

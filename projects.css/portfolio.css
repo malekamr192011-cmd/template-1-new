@@ -1,0 +1,87 @@
+/*Protfolio section*/
+
+.portfolio{
+  background-color: #f9f9f9;
+}
+
+.portfolio-item{
+  width: 30%;
+  margin-bottom: 50px;
+  position: relative;
+  padding: 20px;
+}
+
+.portfolio-item .layer-contant{
+  position:absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0,0.5);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.5s;
+}
+
+.portfolio-item:hover .layer-contant{
+  opacity: 1;
+  visibility: visible;
+}
+
+.layer-contant .category{
+  color:  var(--mincolor);
+  position: relative;
+  top: 10px;
+  opacity: 0;
+  transition: top 0.5s , opacity 0.5s;
+  transition-delay: 0.2s;
+}
+
+.layer-contant a{
+  color: var(--whitecolor);
+  width: 40px;
+  height: 40px;
+  background-color:  var(--mincolor);
+  position: relative;
+  top: 10px;
+  opacity: 0;
+  transition: top 0.5s , opacity 0.5s;
+  transition-delay: 0.3s;
+}
+
+.layer-contant-title{
+  font-size: 20px;
+  color: var(--whitecolor);
+  position: relative;
+  top: 10px;
+  opacity: 0;
+  transition: top 0.5s , opacity 0.5s;
+  transition-delay: 0.3s;
+}
+
+.layer-contant a i{
+  line-height: 40px;
+}
+
+.layer-contant .layer-info{
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 80%;
+  transform: translate(-50%,-50%);
+}
+
+.portfolio-item:hover .layer-contant-title,
+.portfolio-item:hover .layer-contant a,
+.portfolio-item:hover .layer-contant .category{
+  top: 0;
+  opacity: 1;
+}
+
+.portfolio-item.mg{
+  margin: 0 5%;
+}
+
+.portfolio-item img{
+  width: 100%;
+}

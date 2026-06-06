@@ -1,0 +1,63 @@
+/* Pricing section */
+
+.pricing-item{
+  width: 30%;
+  padding: 40px 15px ;
+  border: 1px solid #e8e8e8;
+}
+
+.pricing-item.mg{
+  margin: 0 5%;
+}
+
+.pricing-item-text{
+  font-size: 17px;
+  color: var(--graycolor);
+  transition: color 0.5s;
+}
+
+.pricing-item-permonth{
+  width: 150px;
+  height: 150px;
+  padding: 30px 0;
+  margin:20px auto;
+  border:2px solid  var(--mincolor);
+  border-radius: 50%;
+  transition: color 0.5s;
+}
+
+.pricing-item-permonth .doller{
+  font-size: 50px;
+}
+
+.pricing-item-permonth .month{
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.pricing-list{
+  list-style: none;
+}
+
+.pricing-list li{
+  color: var(--graycolor);
+  line-height: 2;
+}
+
+.pricing-item-purchase{
+  background: none;
+  border: 0;
+  border: 2px solid  var(--mincolor);
+  width: 140px;
+  padding: 10px;
+  margin: 15px auto 0 auto;
+  color:  var(--mincolor);
+}
+
+.pricing-item:hover .pricing-item-permonth{
+  color: var(--whitecolor);
+}
+
+.pricing-item:hover .pricing-item-text{
+  color:  var(--mincolor);
+}

@@ -1,0 +1,137 @@
+/* common */
+
+/*
+     - container
+     - opsacity hover
+     - section header
+     - section padding
+     - hover effect (left to right)
+     - hover effect (top to bottom)
+*/
+/* التكرار في الكود */
+.overlay{
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background: rgba(0,0,0,0.7);
+}
+
+h1,h2,h3,h4,h5{
+  font-family: montserrat,sans-serif;
+}
+
+button{
+  font-family: inherit;
+}
+
+.hover-opacity:hover{
+  opacity: 0.8;
+}
+
+.hover-opacity{
+  transition: opacity 0.5s;
+}
+
+.pd-y{
+  padding: 120px 0;
+}
+
+.ltr-effect,
+.tb-effect{
+  position: relative;
+}
+
+
+.ltr-effect:after,
+.tb-effect:after{
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  background-color: #333;
+  z-index: -1;
+}
+
+.ltr-effect:after{
+  width: 0;
+  transition: width 0.5s;
+}
+
+.tb-effect:after{
+  height: 0;
+  transition: height 0.5s;
+}
+
+.ltr-effect:hover:after{
+  width: 100%;
+}
+
+
+.tb-effect:hover:after{
+  height: 100%;
+}
+
+.content-left{
+  width: 70%;
+}
+
+.content-right{
+  width: 30%;
+  padding: 0 30px;
+}
+
+.content-right .section-title{
+  font-size: 15px;
+}
+
+/* General Css Styles */
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root{
+  --mincolor:#6195ff;
+  --graycolor:#999;
+  --whitecolor:#fff;
+}
+
+
+
+.container {
+  width: 80%;
+  margin: auto;
+}
+
+body{
+  font-family: "Varela Round", sans-serif;
+}
+
+.clear{
+  clear: both;
+}
+
+a{
+  text-decoration: none;
+}
+
+ul{
+  list-style: none;
+}
+
+.section-header .section-title{
+  font-size: 35px;
+}
+
+.section-header .line{
+  width: 40px;
+  height: 3px;
+  margin:0 auto 70px auto;
+  background-color: var(--mincolor);
+}

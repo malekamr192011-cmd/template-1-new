@@ -1,0 +1,51 @@
+.mg-b-5{
+    margin-bottom: 5px; /* yes */
+}
+
+.mg-b-10{
+    margin-bottom: 10px; /* yes */
+}
+
+.mg-b-15{
+    margin-bottom: 15px; /* yes */
+}
+
+.mg-b-20{
+    margin-bottom: 20px; /* yes */
+}
+
+.float-left{
+    float: left; /* yes */
+}
+
+.capitalize{
+    text-transform: capitalize; /* yes */
+}
+
+.uppercase{
+    text-transform: uppercase; /* yes */
+}
+
+.overflow-hidden{
+    overflow: hidden; /* yes */
+}
+
+.display-i-b{
+    display: inline-block; /* yes */
+}
+
+.display-b{
+    display: block; /* yes */
+}
+
+.text-align-c{
+    text-align: center; /* yes */
+}
+
+.width-70{
+    width: 70%;
+}
+
+.bg-gray{
+  background-color: #f9f9f9; /* yes */
+}

@@ -1,0 +1,46 @@
+/* header2 */
+
+.header2{
+    position: relative;
+}
+
+.breadcrumbs{
+    position: absolute;
+    top: 70px;
+    width: 100%;
+    padding: 60px 0;
+    border-top: 1px solid #EEE;
+    border-bottom: 1px solid #EEE;
+}
+
+
+.breadcrumbs-logo{
+    width: 60%;
+}
+
+.breadcrumbs-item{
+    width: 40%;
+}
+
+.breadcrumbs-title{
+    font-size: 38px;
+}
+
+.breadcrumbs-item .breadcrumbs-list{
+    width: 230px;
+    float: right;
+    padding: 10px 0;
+}
+
+.breadcrumbs-slach::before{
+    content: "/";
+    margin: 0 10px;
+}
+
+.breadcrumbs-item .breadcrumbs-list li a{
+    color: var(--mincolor);
+}
+
+.breadcrumbs-text{
+    color: #868F9B;
+}
